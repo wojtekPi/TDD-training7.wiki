@@ -22,7 +22,8 @@ Acceptance criteria:
 2. When exchange service not set and payment is in different currencies, then NullPointerException should  be thrown.
 
 ## Version 0.3.1
-All transactions should be stored in some database.
+Acceptance criteria:
+- All transactions should be stored in some database.
 
 ## Version 0.4
 Acceptance criteria:
