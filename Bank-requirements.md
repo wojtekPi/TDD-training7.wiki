@@ -21,6 +21,9 @@ Acceptance criteria:
  Exchange service should be called to provide proper amounts.
 2. When exchange service not set and payment is in different currencies, then NullPointerException should  be thrown.
 
+## Version 0.3.1
+All transactions should be stored in some database.
+
 ## Version 0.4
 Acceptance criteria:
 1. Should be possible to transfer money:
