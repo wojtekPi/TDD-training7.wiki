@@ -10,7 +10,7 @@ Acceptance criteria:
 ## Version 0.2
 Acceptance criteria:
 1. I want to have different Currencies (on account and in transfer money method) transferMoney(Account,Account,Instrument)
-2. Should throw IllegalArgumentException when incorrect currencies
+2. Should throw IllegalArgumentException when currencies are incompatible
 
 ## Version 0.3
 Acceptance criteria:
